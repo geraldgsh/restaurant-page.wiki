@@ -9,6 +9,7 @@ https://www.sitepoint.com/webpack-beginner-guide/
 https://bootsnipp.com/snippets/R5GlM
 https://demo.tutorialzine.com/2017/02/freebie-4-bootstrap-gallery-templates/#grid
 https://webpack.academy/p/the-core-concepts
+https://medium.com/javascript-training/beginner-s-guide-to-webpack-b1f1a3638460
 
 
 DOM Resources;
