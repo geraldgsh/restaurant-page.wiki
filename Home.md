@@ -1,6 +1,7 @@
 Welcome to the restaurant-page wiki!
 
-References;
+**References**
+
 
 Webpack Resources;
 
@@ -8,6 +9,7 @@ https://www.sitepoint.com/webpack-beginner-guide/
 https://bootsnipp.com/snippets/R5GlM
 https://demo.tutorialzine.com/2017/02/freebie-4-bootstrap-gallery-templates/#grid
 https://webpack.academy/p/the-core-concepts
+
 
 DOM Resources;
 
