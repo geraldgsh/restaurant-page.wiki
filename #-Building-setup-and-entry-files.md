@@ -6,7 +6,7 @@
 
 3. Define output file (main.js) containing output configuration.
 
-4. Define loads for css, files and media.
+4. Define loaders for css, files and media.
 
 ```javascript
 ./webpack.config.js
