@@ -15,9 +15,15 @@ https://medium.com/javascript-training/beginner-s-guide-to-webpack-b1f1a3638460
 DOM Resources;
 
 https://www.youtube.com/watch?v=0ik6X4DJKCc
+
 https://www.youtube.com/watch?v=mPd2aJXCZ2g
+
 https://www.youtube.com/watch?v=wK2cBMcDTss
+
 https://www.youtube.com/watch?v=i37KVt_IcXw
+
 https://www.w3schools.com/js/js_htmldom_eventlistener.asp
+
 https://www.w3schools.com/jsref/met_document_queryselector.asp
+
 https://www.w3schools.com/jsref/event_target.asp
